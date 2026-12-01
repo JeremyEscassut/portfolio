@@ -152,3 +152,18 @@
 - Tests de non-regression: `tools/qa-contrast-audit.js` sans resultat en clair et en sombre, mobile (375 px) et desktop (1440 px), page + fenetres CV et contact.
 - Statut: closed
 - References: `resources/css/app.css`, `resources/views/home.blade.php`, `tools/qa-contrast-audit.js`.
+
+---
+
+## INC-2026-12-01-001
+
+- ID: INC-2026-12-01-001
+- Date: 2026-12-01
+- Environnement: dev
+- Symptomes: le hook local `pre-push` (refus des `.env` versionnes) ne se declenchait plus ; les hooks `post-commit` et `post-merge` echouaient a chaque commit, erreur visible seulement dans `.git/mirror.log`.
+- Impact: plus aucun garde-fou local contre l'envoi d'un `.env` vers le depot public depuis le 2026-11-27 (la protection GitHub « push protection » restait active).
+- Cause racine: les hooks visaient la remote `github`, nom de l'epoque ou GitHub etait un miroir de GitLab ; depuis le passage au depot public, la remote s'appelle `origin` et `github` n'existe plus.
+- Correctif applique: `pre-push` s'applique desormais a toutes les remotes et lance Gitleaks sur les commits envoyes si l'outil est installe ; `post-commit` et `post-merge` (miroir obsolete) desactives, renommes en `*.disabled-mirror-2026-12-01`. Hooks hors depot (`.git/hooks/`), modeles conserves dans le kit securite global de Jeremy.
+- Tests de non-regression: push simule d'un commit contenant `.env` refuse vers `origin` et `archive` ; historique actuel accepte ; suppression de branche acceptee.
+- Statut: closed
+- References: `.git/hooks/pre-push` (local, non versionne).
