@@ -1,0 +1,9 @@
+# Gitleaks configuration (used by the pre-commit / pre-push hooks and manual scans).
+# Default rules, plus one documented false positive.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Translation text: the word « Recommandation » next to « LinkedIn » looks like a LinkedIn client ID to the default rule"
+regexTarget = "match"
+regexes = ['''(?i)recommendations\.linkedin\.[a-z_]+":\s*"Recommandation''']

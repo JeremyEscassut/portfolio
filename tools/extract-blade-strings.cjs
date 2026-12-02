@@ -4,7 +4,8 @@ const path = require('path');
 function walk(dir, filelist = []) {
     const files = fs.readdirSync(dir);
     files.forEach(file => {
-        const filepath = path.join(dir, file);
+        // Names come from readdirSync() on the project's own resources/views: no outside input.
+        const filepath = path.join(dir, file); // nosemgrep: path-join-resolve-traversal
         const stat = fs.statSync(filepath);
         if (stat.isDirectory()) {
             walk(filepath, filelist);
