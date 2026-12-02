@@ -180,6 +180,7 @@ Evaluation du 2026-11-27 : code pret (tests, build, audit de contraste au vert),
 - [ ] Relecture rapide des textes rediges par Jeremy.
 - [x] Lien LinkedIn mis a jour vers `https://www.linkedin.com/in/jeremyescassut` (icone et recommandation, 2026-11-27).
 - [x] Remplacer les PDF des trois CV par les nouvelles versions de Jeremy (2026-11-27) : photo recompressee (environ 140 Ko par fichier), noms de fichiers sans date. Pas de version anglaise : l'interface EN precise que les CV sont en francais.
+- [x] Nouvelle mise a jour des trois CV (versions de novembre 2026 avec l'experience Primever, 2026-12-02) : memes noms et chemins, photo recompressee (environ 165 Ko par fichier au lieu de 1,7 Mo).
 - [x] Merger les pull requests vers `main` (PR #3 en squash, PR #4 en merge commit, 2026-11-27).
 - [x] Rotation des secrets exposes sur l'ancien depot GitLab : cle Mailgun revoquee, mot de passe SMTP change, nouvel `APP_KEY` (2026-11-27).
 - [x] Verifier que la racine web Alwaysdata pointe sur `public/` (confirme par Jeremy le 2026-11-27) (le deploiement rsync envoie tout le dossier du projet : `docs/`, `tests/`, `.claude/`, `CHANGELOG.md`...).
