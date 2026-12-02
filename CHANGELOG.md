@@ -70,6 +70,7 @@ Catégories : **Ajouté**, **Modifié**, **Corrigé**, **Supprimé**, **Sécurit
 - Mentions légales : déclaration de Google Analytics 4 (cookies `_ga`, finalité, transfert vers les États-Unis, moyens de refus). Reprise de la branche `claude/project-thread-v3ra6l` (commit 413f1ae). Le bandeau de consentement a été ajouté ensuite (PR #2).
 
 ### Sécurité
+- Tailwind CSS passe de 4.1.14 à 4.3.5 (outil de build) : supprime la dépendance `tar` vulnérable (`npm audit` : 1 faille haute, aucune en production puisque `node_modules` n'est pas déployé). CSS généré équivalent.
 - Dépendances PHP mises à jour (Laravel 12.34 → 12.74, Symfony, Guzzle, CommonMark…) : `composer audit` passe de 62 alertes, dont une critique, à zéro. `composer.json` fixe la plateforme à PHP 8.2.36, la version du serveur, pour que le verrouillage reste installable en production.
 - En-têtes de sécurité HTTP sur toutes les réponses : `X-Content-Type-Options`, `Referrer-Policy`, `X-Frame-Options` et `frame-ancestors`, `Permissions-Policy`, et `Strict-Transport-Security` en HTTPS (middleware `SecurityHeaders`, et `.htaccess` pour les fichiers statiques).
 - Formulaire de contact limité à 3 messages par visiteur toutes les 10 minutes. Au-delà, la fenêtre se rouvre avec le texte conservé et propose de l'envoyer depuis sa messagerie (FR/EN).
