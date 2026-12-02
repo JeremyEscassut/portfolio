@@ -34,6 +34,21 @@ Exclu : arbitrages techniques (`ARCHITECTURE.md`), priorites et phases (`roadmap
 - Journalisation exploitable sans fuite de donnees sensibles.
 - Erreurs techniques masquees en production.
 
+### Outils de verification (gratuits)
+
+| Outil | Quand | Commande |
+|---|---|---|
+| Gitleaks | Chaque commit et chaque push (hooks `.git/hooks/pre-commit` et `pre-push`) | `gitleaks git --redact .` ; faux positifs documentes dans `.gitleaks.toml` |
+| Audit des dependances | Avant chaque lot | `composer audit` et `npm audit` |
+| Semgrep | Avant chaque PR | `semgrep scan --config p/default --config p/php --config p/javascript --metrics=off --exclude vendor --exclude node_modules --exclude public/build --exclude storage .` |
+| `/security-review` (Claude Code) | Avant chaque PR | Traiter ou justifier chaque constat |
+| TruffleHog | A la reprise du depot et apres toute fuite | `trufflehog git file://. --only-verified` |
+| GitHub | En continu | Scan de secrets, blocage des pushs, Dependabot, signalement prive de failles, branche `main` protegee |
+
+- Un constat est corrige, ou justifie dans le code (`nosemgrep`, `.gitleaks.toml`) avec la raison.
+- Un outil absent ne justifie pas de sauter l'etape en silence : le signaler.
+- Hors perimetre : Nuclei (hebergement mutualise trop limite), Trivy (pas de conteneurs), outils payants sans accord explicite de Jeremy.
+
 ## Gouvernance des tests metier
 
 ### Declencheurs obligatoires
