@@ -28,6 +28,7 @@ Catégories : **Ajouté**, **Modifié**, **Corrigé**, **Supprimé**, **Sécurit
 - Carrousel Admiral : chaque capture est annoncée aux lecteurs d'écran (« Capture 2 sur 3 ») quand on change de capture, aux flèches, aux points ou au doigt.
 
 ### Modifié
+- CV remplacés par les nouvelles versions de novembre 2026 (expérience Primever, références) pour les trois profils, sous les mêmes noms de fichiers. Photo recompressée : environ 165 Ko par fichier au lieu de 1,7 Mo.
 - Titre de l'onglet de l'accueil : « Jérémy Escassut · » suivi du métier, au lieu de « Portfolio - Jérémy Escassut ».
 - Les adresses inconnues renvoient une vraie page 404 au lieu de l'accueil (qui répondait avec un code 200). Les routes « attrape-tout » et le bloc de redirection devenu inaccessible sont supprimés de `routes/web.php`.
 - Les toasts du formulaire de contact disparaissent après 10 secondes au lieu de 20 (toujours en pause au survol et au focus).
