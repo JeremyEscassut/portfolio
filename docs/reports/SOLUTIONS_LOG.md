@@ -132,3 +132,13 @@ Ce fichier centralise les solutions appliquees au projet, au format court et reu
 - Solution: `tools/qa-contrast-audit.js` copie les regles `:hover` / `:focus-visible` sur des classes `.qa-hover` / `.qa-focus`, desactive les transitions et calcule le contraste texte/icone contre le fond reel (y compris `::before` / `::after`). A lancer en clair et en sombre, fenetres ouvertes.
 - References: `tools/qa-contrast-audit.js`.
 - Tags: ui | accessibilite | tests
+
+## 14) Installer les outils de securite sur un Mac Intel (macOS 15)
+
+- Date: 2026-12-02
+- Contexte: `brew install semgrep trufflehog` compilait tout depuis les sources (aucun binaire Homebrew pour Intel sous macOS 15) ; la compilation de Semgrep (OCaml) prenait plus d'une heure.
+- Cause: Homebrew ne fournit plus de binaires precompiles pour cette plateforme, et Semgrep ne publie plus de binaire `semgrep-core` Intel macOS depuis la version 1.183.0.
+- Solution: Gitleaks via Homebrew ; Semgrep via `pipx install "semgrep==1.182.0"` (derniere version avec binaire Intel) ; TruffleHog via Homebrew en arriere-plan (compilation Go).
+- Procedure a retenir pour la prochaine fois: verifier `uname -m` avant d'installer ; sur Intel, preferer pipx pour Semgrep et lancer les compilations Homebrew en arriere-plan.
+- References: `docs/governance/Guidelines.md` (Outils de verification).
+- Tags: securite | outillage | macos
