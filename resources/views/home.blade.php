@@ -168,6 +168,7 @@ $icon = function (string $name): string {
 					</a>
 				</p>
 				<p>{{ __('about.p3') }}</p>
+				<p class="about-availability">{{ __('about.availability') }}</p>
 				<p>{{ __('about.p4') }}</p>
 			</div>
 		</section>
@@ -345,6 +346,13 @@ $icon = function (string $name): string {
 					</div>
 				</div>
 				<div class="timeline__item">
+					<p class="timeline__date">{{ __('studies.training.dates') }}</p>
+					<div>
+						<h3 class="timeline__title">{{ __('studies.training.title') }}</h3>
+						<p>{{ __('studies.training.description') }}</p>
+					</div>
+				</div>
+				<div class="timeline__item">
 					<p class="timeline__date">{{ __('studies.master.dates') }}</p>
 					<div>
 						<h3 class="timeline__title">{{ __('studies.master.title') }}</h3>
@@ -373,6 +381,7 @@ $icon = function (string $name): string {
 
 				<div class="reco reco--letter">
 					<p class="reco__name">{{ __('recommendations.pdf.title') }}</p>
+					<p class="reco__role">{{ __('recommendations.pdf.role') }}</p>
 					<p class="reco__context">{{ __('recommendations.pdf.context') }}</p>
 					<p>{{ __('recommendations.pdf.body') }}</p>
 					<a href="{{ asset('recommandations/Jérémy Escassut - Lettre de recommandation par Pierre Souillé.pdf') }}" target="_blank" rel="noopener noreferrer" class="pf-btn pf-btn--secondary pf-btn--small">
@@ -573,8 +582,9 @@ $contactAddress = config('mail.public_contact_address');
 @php
 $cvs = [
 	['file' => 'ESCASSUT_JEREMY_-_CV_Développeur_Full_Stack_orienté_Produit_&_UX.pdf', 'title' => 'cv.modal.dev', 'desc' => 'cv.modal.dev_desc'],
-	['file' => 'ESCASSUT_JEREMY_-_CV_Chef_de_projet_Coordination_internationale.pdf', 'title' => 'cv.modal.pm', 'desc' => 'cv.modal.pm_desc'],
+	['file' => 'ESCASSUT_JEREMY_-_CV_Chef_de_Projet_IT.pdf', 'title' => 'cv.modal.pm', 'desc' => 'cv.modal.pm_desc'],
 	['file' => 'ESCASSUT_JEREMY_-_CV_Product_Owner_-_Transformation_digitale.pdf', 'title' => 'cv.modal.po', 'desc' => 'cv.modal.po_desc'],
+	['file' => 'ESCASSUT_JEREMY_-_CV_Business_Analyst_AMOA.pdf', 'title' => 'cv.modal.ba', 'desc' => 'cv.modal.ba_desc'],
 ];
 @endphp
 {{-- Native modal dialog, opened through the URL hash #cv-selector-modal (resources/js/app.js). --}}

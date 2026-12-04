@@ -112,4 +112,22 @@ class HomePageContentTest extends TestCase
                 ->assertSee($label, false);
         }
     }
+
+    #[\PHPUnit\Framework\Attributes\Test]
+    public function recruiter_facts_from_the_cvs_are_shown_in_both_languages()
+    {
+        // Availability, mobility, languages and the recommender's role come from the
+        // December 2026 CVs; both locales must show them.
+        $fr = $this->get(route('home', ['locale' => 'fr']));
+        $fr->assertOk();
+        $fr->assertSee('Disponible immédiatement', false);
+        $fr->assertSee('Anglais bilingue (C2)', false);
+        $fr->assertSee('Agent général, ADM Assurances (MMA Agen)', false);
+
+        $en = $this->get(route('home', ['locale' => 'en']));
+        $en->assertOk();
+        $en->assertSee('Available immediately', false);
+        $en->assertSee('Fluent English (C2)', false);
+        $en->assertSee('General agent, ADM Assurances (MMA Agen)', false);
+    }
 }

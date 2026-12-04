@@ -16,6 +16,7 @@
 3. Google Analytics : mentions legales corrigees ; reste le consentement avant chargement (bandeau) ou une mesure sans cookie. [En cours]
 4. Garantir un affichage fiable sur navigateurs/appareils principaux : il reste Safari, Firefox, Edge et appareils reels. [En cours]
 5. Consolider la gouvernance et l'exploitation. [Continu]
+6. Aligner le contenu et les CV sur le parcours verifie de Jeremy (phase 9). [En cours]
 
 ## Plan par phases
 
@@ -81,7 +82,7 @@ Criteres de sortie :
 - [ ] Basculer le contact sur l'adresse pro `jeremyescassut@gmail.com` :
     - [ ] configurer la boite / l'envoi sur Alwaysdata,
     - [ ] mettre a jour `MAIL_CONTACT_ADDRESS` (reception du formulaire) dans le `.env` de production ; `MAIL_PUBLIC_CONTACT_ADDRESS` (adresse affichee aux visiteurs) vaut deja cette adresse par defaut,
-    - [ ] mettre a jour l'adresse des mentions legales (`mentions.*` dans `resources/lang/fr.json` et `en.json`, actuellement `j.losaint@gmail.com`),
+    - [x] mettre a jour l'adresse des mentions legales (`mentions.*` dans `resources/lang/fr.json` et `en.json`) : `jeremyescassut@gmail.com` (2026-12-04), et retrait de l'adresse postale (LCEN art. 6-III-2, accord de Jeremy),
     - [ ] tester un envoi reel du formulaire apres bascule.
 
 ## Phase 5 - Evolutions produit et UX
@@ -199,6 +200,26 @@ Source : `docs/reports/AUDIT_2026-11-27.md`.
 - [x] `public/cv-archive/` supprime (P-4, decision de Jeremy). Licence (P-8) : pas de licence, droits reserves, precise dans le README.
 - [x] README de presentation du depot (P-7).
 - [x] Nouveau depot public `JeremyEscassut/portfolio` depuis l'historique propre, ancien renomme `portfolio-archive` et archive (S-1, S-2) ; lien « Voir le code » dans le paragraphe IA (2026-11-27).
+
+## Phase 9 - Contenu aligne sur les CV de decembre 2026
+
+Source : CV de Jeremy du 2026-12-04 (Product Owner, Business Analyst / AMOA), seule reference pour les faits publies. Aucune information confidentielle ajoutee.
+
+- [x] Revue complete du contenu au regard des CV : « A propos » (11 ans, Apple), disponibilite, mobilite et langues, stage ADM (MVP livre en 3 mois, missions), e2f (Santa Clara puis Toulouse, Apple, Cupertino, TestFlight), etudes (C2RT, dates, Cetim, label EMT), role de Pierre Souille, projet CRM Admiral. FR et EN.
+- [x] CV Product Owner remplace par la version du 2026-12-04 (meme nom de fichier ; 270 Ko, photo deja reduite).
+- [ ] Remplacer les autres CV si Jeremy les refait dans la nouvelle mise en page.
+- [x] CV Business Analyst / AMOA ajoute en 4e choix de la fenetre CV (verifie a 390x844), dans un commit a part pour pouvoir le retirer si Jeremy ne le retient pas.
+- [ ] Validation par Jeremy de l'ajout du CV Business Analyst / AMOA et de l'ordre des CV.
+- [x] Mentions legales : adresse postale retiree, adresse e-mail unifiee sur `jeremyescassut@gmail.com` (accord de Jeremy, 2026-12-04).
+- [x] CV Business Analyst / AMOA remplace par la version web validee par Jeremy (2026-12-04) : sans telephone, « References disponibles sur demande ».
+- [x] CV Chef de projet remplace par la version web « Chef de Projet IT » (2026-12-04), renomme `ESCASSUT_JEREMY_-_CV_Chef_de_Projet_IT.pdf` ; l'ancienne adresse du PDF n'existe plus.
+- [ ] Versions web des CV Product Owner (en attente d'une correction) et Developpeur.
+- [ ] Retirer l'adresse postale de l'historique du depot public (reecriture d'historique, a decider avec Jeremy : regle « Proteger main » a suspendre, forks et caches non couverts).
+- [ ] Aligner la stack sur le Master Profile (niveaux reels : pratique en entreprise, utilise avec Copilot, vu en formation) ; ajout de TypeScript et Figma annule a la demande de Jeremy (« pas besoin de surcharger »). Proposition a valider.
+- [x] Intitule e2f (« Traducteur » en premier) et dates du Master (2010-2012) tranches par le Master Profile.
+- [x] Deuxieme passe sur le contenu a partir du Master Profile de Jeremy (2026-12-04) : role sur Admiral (developpement assiste par Copilot), revue de code externe, A 2 balles (gestion de budgets), Primever, ADM (securite, RGPD), e2f (Siri, stage de 18 mois, remplacement du chef de projet, parc informatique), etudes detaillees et bloc « Formation continue ».
+- [ ] Erasmus a Bangor dans la section Etudes (dates et niveau a confirmer par Jeremy).
+- [ ] Livret CDA et Breaking Cat : absents du Master Profile, roles a confirmer par Jeremy.
 
 ## Plan du jour - execution rapide (2026-11-27)
 
