@@ -211,7 +211,7 @@ Source : CV de Jeremy du 2026-12-04 (Product Owner, Business Analyst / AMOA), se
 - [x] CV Business Analyst / AMOA ajoute en 4e choix de la fenetre CV (verifie a 390x844), dans un commit a part pour pouvoir le retirer si Jeremy ne le retient pas.
 - [ ] Validation par Jeremy de l'ajout du CV Business Analyst / AMOA et de l'ordre des CV.
 - [ ] Decider des donnees personnelles publiees dans les CV et les mentions legales (telephone, e-mails des references, adresse postale, deux adresses e-mail differentes).
-- [x] Aligner la stack sur le CV developpeur : TypeScript (Front) et Figma (Autres), logos Simple Icons (CC0). Rien n'est retire sans accord de Jeremy (Ionic, Node.js absents du CV).
+- [ ] Aligner la stack sur le CV developpeur (TypeScript, Figma, etc.).
 - [ ] Trancher l'intitule e2f (« Traducteur et chef de projets » ou « Traducteur, avec gestion de projets ») et les dates du Master.
 
 ## Plan du jour - execution rapide (2026-11-27)

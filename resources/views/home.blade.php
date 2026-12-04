@@ -391,9 +391,9 @@ $icon = function (string $name): string {
 
 			@php
 			$stack = [
-				'front' => ['angular' => 'Angular', 'react' => 'React', 'typescript' => 'TypeScript', 'html5' => 'HTML5', 'ionic' => 'Ionic'],
+				'front' => ['angular' => 'Angular', 'react' => 'React', 'html5' => 'HTML5', 'ionic' => 'Ionic'],
 				'back' => ['laravel' => 'Laravel', 'nodejs' => 'Node.js', 'python' => 'Python', 'django' => 'Django', 'java' => 'Java', 'spring-boot' => 'Spring Boot', 'symfony' => 'Symfony', 'postgresql' => 'PostgreSQL', 'mysql' => 'MySQL'],
-				'other' => ['jira' => 'Jira', 'figma' => 'Figma', 'postman' => 'Postman', 'php' => 'PHP'],
+				'other' => ['jira' => 'Jira', 'postman' => 'Postman', 'php' => 'PHP'],
 				'ai' => ['claude-code' => 'Claude Code', 'codex' => 'Codex', 'lovable' => 'Lovable'],
 			];
 			@endphp
