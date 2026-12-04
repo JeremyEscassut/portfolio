@@ -69,7 +69,7 @@ Chaque fichier commence par un commentaire qui résume son rôle.
 - `public/images/` : photos de profil, captures des projets (`projects/`, en WebP), icônes CV (`icons/`).
 - `public/cv/`, `public/recommandations/` : PDF téléchargeables.
 - `public/mov/` : vidéo de démo.
-- `resources/svg/` : icônes intégrées directement dans le HTML (stack, réseaux, contact). Les logos Claude Code, Codex et Lovable viennent de LobeHub Icons (licence MIT, source indiquée dans chaque fichier). TypeScript et Figma viennent de Simple Icons (licence CC0).
+- `resources/svg/` : icônes intégrées directement dans le HTML (stack, réseaux, contact). Les logos Claude Code, Codex et Lovable viennent de LobeHub Icons (licence MIT, source indiquée dans chaque fichier).
 
 ## Pièges connus
 

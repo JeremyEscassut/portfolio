@@ -9,7 +9,6 @@ Catégories : **Ajouté**, **Modifié**, **Corrigé**, **Supprimé**, **Sécurit
 
 ### Ajouté
 - Quatrième CV dans la fenêtre de choix : Business Analyst / AMOA (analyse fonctionnelle et recette).
-- Stack : TypeScript (Front) et Figma (Autres), comme sur le CV développeur. Logos Simple Icons (licence CC0).
 - Lien « Voir le code et les règles de ce portfolio » sous le paragraphe sur l'IA, vers le dépôt public GitHub.
 - Aperçu des liens partagés (LinkedIn, messageries) : balises Open Graph et Twitter, avec une image d'aperçu en français et en anglais (`public/images/og-fr.jpg`, `og-en.jpg`).
 - Référencement : URL canonique et liens `hreflang` FR/EN sur chaque page, données structurées `Person` (schema.org) sur l'accueil, `sitemap.xml` déclaré dans `robots.txt`.
