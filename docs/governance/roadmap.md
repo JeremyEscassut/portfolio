@@ -208,7 +208,8 @@ Source : CV de Jeremy du 2026-12-04 (Product Owner, Business Analyst / AMOA), se
 - [x] Revue complete du contenu au regard des CV : « A propos » (11 ans, Apple), disponibilite, mobilite et langues, stage ADM (MVP livre en 3 mois, missions), e2f (Santa Clara puis Toulouse, Apple, Cupertino, TestFlight), etudes (C2RT, dates, Cetim, label EMT), role de Pierre Souille, projet CRM Admiral. FR et EN.
 - [x] CV Product Owner remplace par la version du 2026-12-04 (meme nom de fichier ; 270 Ko, photo deja reduite).
 - [ ] Remplacer les autres CV si Jeremy les refait dans la nouvelle mise en page.
-- [ ] Decider de l'ajout d'un CV Business Analyst / AMOA dans la fenetre de choix (4 CV au plus).
+- [x] CV Business Analyst / AMOA ajoute en 4e choix de la fenetre CV (verifie a 390x844), dans un commit a part pour pouvoir le retirer si Jeremy ne le retient pas.
+- [ ] Validation par Jeremy de l'ajout du CV Business Analyst / AMOA et de l'ordre des CV.
 - [ ] Decider des donnees personnelles publiees dans les CV et les mentions legales (telephone, e-mails des references, adresse postale, deux adresses e-mail differentes).
 - [x] Aligner la stack sur le CV developpeur : TypeScript (Front) et Figma (Autres), logos Simple Icons (CC0). Rien n'est retire sans accord de Jeremy (Ionic, Node.js absents du CV).
 - [ ] Trancher l'intitule e2f (« Traducteur et chef de projets » ou « Traducteur, avec gestion de projets ») et les dates du Master.

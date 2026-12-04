@@ -50,4 +50,15 @@ class CvPageTest extends TestCase
         $response->assertSee('Product Owner', false);
         $response->assertSee('ESCASSUT_JEREMY_-_CV_Product_Owner_-_Transformation_digitale.pdf', false);
     }
+
+    #[\PHPUnit\Framework\Attributes\Test]
+    public function home_page_includes_the_business_analyst_cv_option_in_the_modal()
+    {
+        $response = $this->get(route('home', ['locale' => 'fr']));
+
+        $response->assertOk();
+        $response->assertSee('CV Business Analyst / AMOA', false);
+        $response->assertSee('ESCASSUT_JEREMY_-_CV_Business_Analyst_AMOA.pdf', false);
+        $this->assertFileExists(public_path('cv/ESCASSUT_JEREMY_-_CV_Business_Analyst_AMOA.pdf'));
+    }
 }
