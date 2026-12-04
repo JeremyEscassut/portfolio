@@ -30,6 +30,7 @@ Catégories : **Ajouté**, **Modifié**, **Corrigé**, **Supprimé**, **Sécurit
 - Carrousel Admiral : chaque capture est annoncée aux lecteurs d'écran (« Capture 2 sur 3 ») quand on change de capture, aux flèches, aux points ou au doigt.
 
 ### Modifié
+- CV Chef de projet remplacé par la version web « Chef de Projet IT » (sans téléphone ni e-mails des références) et renommé `ESCASSUT_JEREMY_-_CV_Chef_de_Projet_IT.pdf` ; libellé de la fenêtre de choix mis à jour (« Cadrage, coordination et outils métier »).
 - Contenu relu à partir du Master Profile de Jérémy : rôle sur Admiral (développement assisté par GitHub Copilot) et extrait de la revue de code externe, À 2 balles présenté comme une application de gestion de budgets, missions Primever et ADM précisées (logs Okta, sécurité, RGPD), e2f (Siri, stage de 18 mois à Santa Clara, remplacement du chef de projet, parc informatique), Master daté 2010–2012 et détaillé, CDA avec les technologies abordées, télétravail à temps plein pendant plus de 5 ans.
 - Mentions légales : l'adresse postale n'est plus publiée (un particulier peut se limiter à l'identité de l'hébergeur, LCEN art. 6-III-2) et l'adresse e-mail affichée devient `jeremyescassut@gmail.com`, comme sur les CV et le formulaire de contact.
 - CV Product Owner remplacé par la version du 4 décembre 2026 (même nom de fichier).

@@ -212,7 +212,8 @@ Source : CV de Jeremy du 2026-12-04 (Product Owner, Business Analyst / AMOA), se
 - [ ] Validation par Jeremy de l'ajout du CV Business Analyst / AMOA et de l'ordre des CV.
 - [x] Mentions legales : adresse postale retiree, adresse e-mail unifiee sur `jeremyescassut@gmail.com` (accord de Jeremy, 2026-12-04).
 - [x] CV Business Analyst / AMOA remplace par la version web validee par Jeremy (2026-12-04) : sans telephone, « References disponibles sur demande ».
-- [ ] Versions web (sans telephone ni e-mails des references) des CV Developpeur, Chef de projet et Product Owner.
+- [x] CV Chef de projet remplace par la version web « Chef de Projet IT » (2026-12-04), renomme `ESCASSUT_JEREMY_-_CV_Chef_de_Projet_IT.pdf` ; l'ancienne adresse du PDF n'existe plus.
+- [ ] Versions web des CV Product Owner (en attente d'une correction) et Developpeur.
 - [ ] Retirer l'adresse postale de l'historique du depot public (reecriture d'historique, a decider avec Jeremy : regle « Proteger main » a suspendre, forks et caches non couverts).
 - [ ] Aligner la stack sur le Master Profile (niveaux reels : pratique en entreprise, utilise avec Copilot, vu en formation) ; ajout de TypeScript et Figma annule a la demande de Jeremy (« pas besoin de surcharger »). Proposition a valider.
 - [x] Intitule e2f (« Traducteur » en premier) et dates du Master (2010-2012) tranches par le Master Profile.
