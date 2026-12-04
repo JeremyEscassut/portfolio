@@ -8,6 +8,7 @@ Catégories : **Ajouté**, **Modifié**, **Corrigé**, **Supprimé**, **Sécurit
 ## [Non publié]
 
 ### Ajouté
+- Bloc « Formation continue » dans les études : MOOC SecNumAcadémie de l'ANSSI, certifications PSPO I et PSM I en préparation, formations LinkedIn Learning.
 - Quatrième CV dans la fenêtre de choix : Business Analyst / AMOA (analyse fonctionnelle et recette).
 - Lien « Voir le code et les règles de ce portfolio » sous le paragraphe sur l'IA, vers le dépôt public GitHub.
 - Aperçu des liens partagés (LinkedIn, messageries) : balises Open Graph et Twitter, avec une image d'aperçu en français et en anglais (`public/images/og-fr.jpg`, `og-en.jpg`).
@@ -29,6 +30,7 @@ Catégories : **Ajouté**, **Modifié**, **Corrigé**, **Supprimé**, **Sécurit
 - Carrousel Admiral : chaque capture est annoncée aux lecteurs d'écran (« Capture 2 sur 3 ») quand on change de capture, aux flèches, aux points ou au doigt.
 
 ### Modifié
+- Contenu relu à partir du Master Profile de Jérémy : rôle sur Admiral (développement assisté par GitHub Copilot) et extrait de la revue de code externe, À 2 balles présenté comme une application de gestion de budgets, missions Primever et ADM précisées (logs Okta, sécurité, RGPD), e2f (Siri, stage de 18 mois à Santa Clara, remplacement du chef de projet, parc informatique), Master daté 2010–2012 et détaillé, CDA avec les technologies abordées, télétravail à temps plein pendant plus de 5 ans.
 - Mentions légales : l'adresse postale n'est plus publiée (un particulier peut se limiter à l'identité de l'hébergeur, LCEN art. 6-III-2) et l'adresse e-mail affichée devient `jeremyescassut@gmail.com`, comme sur les CV et le formulaire de contact.
 - CV Product Owner remplacé par la version du 4 décembre 2026 (même nom de fichier).
 - Contenu aligné sur les CV de décembre 2026, en français et en anglais : « À propos » (11 ans de projets internationaux, principalement pour Apple), nouveau paragraphe disponibilité, mobilité et langues, stage ADM (MVP livré en 3 mois, missions détaillées), e2f (Santa Clara puis Toulouse, Apple, Cupertino, tests de localisation iOS), études (C2RT, dates, Cetim, label EMT), fonction de Pierre Souillé sous sa recommandation, description du projet CRM Admiral.

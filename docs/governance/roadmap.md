@@ -213,8 +213,11 @@ Source : CV de Jeremy du 2026-12-04 (Product Owner, Business Analyst / AMOA), se
 - [x] Mentions legales : adresse postale retiree, adresse e-mail unifiee sur `jeremyescassut@gmail.com` (accord de Jeremy, 2026-12-04).
 - [ ] CV publics : versions web sans telephone ni e-mails des references (a confirmer avec Jeremy).
 - [ ] Retirer l'adresse postale de l'historique du depot public (reecriture d'historique, a decider avec Jeremy : regle « Proteger main » a suspendre, forks et caches non couverts).
-- [ ] Aligner la stack sur le CV developpeur (TypeScript, Figma, etc.).
-- [ ] Trancher l'intitule e2f (« Traducteur et chef de projets » ou « Traducteur, avec gestion de projets ») et les dates du Master.
+- [ ] Aligner la stack sur le Master Profile (niveaux reels : pratique en entreprise, utilise avec Copilot, vu en formation) ; ajout de TypeScript et Figma annule a la demande de Jeremy (« pas besoin de surcharger »). Proposition a valider.
+- [x] Intitule e2f (« Traducteur » en premier) et dates du Master (2010-2012) tranches par le Master Profile.
+- [x] Deuxieme passe sur le contenu a partir du Master Profile de Jeremy (2026-12-04) : role sur Admiral (developpement assiste par Copilot), revue de code externe, A 2 balles (gestion de budgets), Primever, ADM (securite, RGPD), e2f (Siri, stage de 18 mois, remplacement du chef de projet, parc informatique), etudes detaillees et bloc « Formation continue ».
+- [ ] Erasmus a Bangor dans la section Etudes (dates et niveau a confirmer par Jeremy).
+- [ ] Livret CDA et Breaking Cat : absents du Master Profile, roles a confirmer par Jeremy.
 
 ## Plan du jour - execution rapide (2026-11-27)
 

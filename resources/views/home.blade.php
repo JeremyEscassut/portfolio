@@ -346,6 +346,13 @@ $icon = function (string $name): string {
 					</div>
 				</div>
 				<div class="timeline__item">
+					<p class="timeline__date">{{ __('studies.training.dates') }}</p>
+					<div>
+						<h3 class="timeline__title">{{ __('studies.training.title') }}</h3>
+						<p>{{ __('studies.training.description') }}</p>
+					</div>
+				</div>
+				<div class="timeline__item">
 					<p class="timeline__date">{{ __('studies.master.dates') }}</p>
 					<div>
 						<h3 class="timeline__title">{{ __('studies.master.title') }}</h3>
