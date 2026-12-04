@@ -206,7 +206,8 @@ Source : `docs/reports/AUDIT_2026-11-27.md`.
 Source : CV de Jeremy du 2026-12-04 (Product Owner, Business Analyst / AMOA), seule reference pour les faits publies. Aucune information confidentielle ajoutee.
 
 - [x] Revue complete du contenu au regard des CV : « A propos » (11 ans, Apple), disponibilite, mobilite et langues, stage ADM (MVP livre en 3 mois, missions), e2f (Santa Clara puis Toulouse, Apple, Cupertino, TestFlight), etudes (C2RT, dates, Cetim, label EMT), role de Pierre Souille, projet CRM Admiral. FR et EN.
-- [ ] Remplacer les PDF des CV par les versions de decembre 2026 (en attente de la liste definitive de Jeremy).
+- [x] CV Product Owner remplace par la version du 2026-12-04 (meme nom de fichier ; 270 Ko, photo deja reduite).
+- [ ] Remplacer les autres CV si Jeremy les refait dans la nouvelle mise en page.
 - [ ] Decider de l'ajout d'un CV Business Analyst / AMOA dans la fenetre de choix (4 CV au plus).
 - [ ] Decider des donnees personnelles publiees dans les CV et les mentions legales (telephone, e-mails des references, adresse postale, deux adresses e-mail differentes).
 - [x] Aligner la stack sur le CV developpeur : TypeScript (Front) et Figma (Autres), logos Simple Icons (CC0). Rien n'est retire sans accord de Jeremy (Ionic, Node.js absents du CV).

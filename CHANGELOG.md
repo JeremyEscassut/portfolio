@@ -29,6 +29,7 @@ Catégories : **Ajouté**, **Modifié**, **Corrigé**, **Supprimé**, **Sécurit
 - Carrousel Admiral : chaque capture est annoncée aux lecteurs d'écran (« Capture 2 sur 3 ») quand on change de capture, aux flèches, aux points ou au doigt.
 
 ### Modifié
+- CV Product Owner remplacé par la version du 4 décembre 2026 (même nom de fichier).
 - Contenu aligné sur les CV de décembre 2026, en français et en anglais : « À propos » (11 ans de projets internationaux, principalement pour Apple), nouveau paragraphe disponibilité, mobilité et langues, stage ADM (MVP livré en 3 mois, missions détaillées), e2f (Santa Clara puis Toulouse, Apple, Cupertino, tests de localisation iOS), études (C2RT, dates, Cetim, label EMT), fonction de Pierre Souillé sous sa recommandation, description du projet CRM Admiral.
 - CV remplacés par les nouvelles versions de novembre 2026 (expérience Primever, références) pour les trois profils, sous les mêmes noms de fichiers. Photo recompressée : environ 165 Ko par fichier au lieu de 1,7 Mo.
 - Titre de l'onglet de l'accueil : « Jérémy Escassut · » suivi du métier, au lieu de « Portfolio - Jérémy Escassut ».
