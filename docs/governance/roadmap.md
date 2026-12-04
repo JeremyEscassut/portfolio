@@ -82,7 +82,7 @@ Criteres de sortie :
 - [ ] Basculer le contact sur l'adresse pro `jeremyescassut@gmail.com` :
     - [ ] configurer la boite / l'envoi sur Alwaysdata,
     - [ ] mettre a jour `MAIL_CONTACT_ADDRESS` (reception du formulaire) dans le `.env` de production ; `MAIL_PUBLIC_CONTACT_ADDRESS` (adresse affichee aux visiteurs) vaut deja cette adresse par defaut,
-    - [ ] mettre a jour l'adresse des mentions legales (`mentions.*` dans `resources/lang/fr.json` et `en.json`, actuellement `j.losaint@gmail.com`),
+    - [x] mettre a jour l'adresse des mentions legales (`mentions.*` dans `resources/lang/fr.json` et `en.json`) : `jeremyescassut@gmail.com` (2026-12-04), et retrait de l'adresse postale (LCEN art. 6-III-2, accord de Jeremy),
     - [ ] tester un envoi reel du formulaire apres bascule.
 
 ## Phase 5 - Evolutions produit et UX
@@ -210,7 +210,9 @@ Source : CV de Jeremy du 2026-12-04 (Product Owner, Business Analyst / AMOA), se
 - [ ] Remplacer les autres CV si Jeremy les refait dans la nouvelle mise en page.
 - [x] CV Business Analyst / AMOA ajoute en 4e choix de la fenetre CV (verifie a 390x844), dans un commit a part pour pouvoir le retirer si Jeremy ne le retient pas.
 - [ ] Validation par Jeremy de l'ajout du CV Business Analyst / AMOA et de l'ordre des CV.
-- [ ] Decider des donnees personnelles publiees dans les CV et les mentions legales (telephone, e-mails des references, adresse postale, deux adresses e-mail differentes).
+- [x] Mentions legales : adresse postale retiree, adresse e-mail unifiee sur `jeremyescassut@gmail.com` (accord de Jeremy, 2026-12-04).
+- [ ] CV publics : versions web sans telephone ni e-mails des references (a confirmer avec Jeremy).
+- [ ] Retirer l'adresse postale de l'historique du depot public (reecriture d'historique, a decider avec Jeremy : regle « Proteger main » a suspendre, forks et caches non couverts).
 - [ ] Aligner la stack sur le CV developpeur (TypeScript, Figma, etc.).
 - [ ] Trancher l'intitule e2f (« Traducteur et chef de projets » ou « Traducteur, avec gestion de projets ») et les dates du Master.
 
