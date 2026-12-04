@@ -16,6 +16,7 @@
 3. Google Analytics : mentions legales corrigees ; reste le consentement avant chargement (bandeau) ou une mesure sans cookie. [En cours]
 4. Garantir un affichage fiable sur navigateurs/appareils principaux : il reste Safari, Firefox, Edge et appareils reels. [En cours]
 5. Consolider la gouvernance et l'exploitation. [Continu]
+6. Aligner le contenu et les CV sur le parcours verifie de Jeremy (phase 9). [En cours]
 
 ## Plan par phases
 
@@ -199,6 +200,17 @@ Source : `docs/reports/AUDIT_2026-11-27.md`.
 - [x] `public/cv-archive/` supprime (P-4, decision de Jeremy). Licence (P-8) : pas de licence, droits reserves, precise dans le README.
 - [x] README de presentation du depot (P-7).
 - [x] Nouveau depot public `JeremyEscassut/portfolio` depuis l'historique propre, ancien renomme `portfolio-archive` et archive (S-1, S-2) ; lien « Voir le code » dans le paragraphe IA (2026-11-27).
+
+## Phase 9 - Contenu aligne sur les CV de decembre 2026
+
+Source : CV de Jeremy du 2026-12-04 (Product Owner, Business Analyst / AMOA), seule reference pour les faits publies. Aucune information confidentielle ajoutee.
+
+- [x] Revue complete du contenu au regard des CV : « A propos » (11 ans, Apple), disponibilite, mobilite et langues, stage ADM (MVP livre en 3 mois, missions), e2f (Santa Clara puis Toulouse, Apple, Cupertino, TestFlight), etudes (C2RT, dates, Cetim, label EMT), role de Pierre Souille, projet CRM Admiral. FR et EN.
+- [ ] Remplacer les PDF des CV par les versions de decembre 2026 (en attente de la liste definitive de Jeremy).
+- [ ] Decider de l'ajout d'un CV Business Analyst / AMOA dans la fenetre de choix (4 CV au plus).
+- [ ] Decider des donnees personnelles publiees dans les CV et les mentions legales (telephone, e-mails des references, adresse postale, deux adresses e-mail differentes).
+- [ ] Aligner la stack sur le CV developpeur (TypeScript, Figma, etc.).
+- [ ] Trancher l'intitule e2f (« Traducteur et chef de projets » ou « Traducteur, avec gestion de projets ») et les dates du Master.
 
 ## Plan du jour - execution rapide (2026-11-27)
 

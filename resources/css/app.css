@@ -3524,6 +3524,7 @@ html body #content .reco--letter {
     border-left: 2px solid var(--pf-rule);
 }
 
+html body #content .reco--letter .reco__role,
 html body #content .reco--letter .reco__context {
     margin-top: 0.125rem;
 }
