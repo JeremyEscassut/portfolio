@@ -9,7 +9,7 @@ Catégories : **Ajouté**, **Modifié**, **Corrigé**, **Supprimé**, **Sécurit
 
 ### Ajouté
 - Bloc « Formation continue » dans les études : MOOC SecNumAcadémie de l'ANSSI, certifications PSPO I et PSM I en préparation, formations LinkedIn Learning.
-- Quatrième CV dans la fenêtre de choix : Business Analyst / AMOA (analyse fonctionnelle et recette).
+- Quatrième CV dans la fenêtre de choix : Business Analyst / AMOA (analyse fonctionnelle et recette), dans sa version web : sans numéro de téléphone, références disponibles sur demande.
 - Lien « Voir le code et les règles de ce portfolio » sous le paragraphe sur l'IA, vers le dépôt public GitHub.
 - Aperçu des liens partagés (LinkedIn, messageries) : balises Open Graph et Twitter, avec une image d'aperçu en français et en anglais (`public/images/og-fr.jpg`, `og-en.jpg`).
 - Référencement : URL canonique et liens `hreflang` FR/EN sur chaque page, données structurées `Person` (schema.org) sur l'accueil, `sitemap.xml` déclaré dans `robots.txt`.
