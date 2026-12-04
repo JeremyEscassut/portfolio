@@ -168,6 +168,7 @@ $icon = function (string $name): string {
 					</a>
 				</p>
 				<p>{{ __('about.p3') }}</p>
+				<p class="about-availability">{{ __('about.availability') }}</p>
 				<p>{{ __('about.p4') }}</p>
 			</div>
 		</section>
@@ -373,6 +374,7 @@ $icon = function (string $name): string {
 
 				<div class="reco reco--letter">
 					<p class="reco__name">{{ __('recommendations.pdf.title') }}</p>
+					<p class="reco__role">{{ __('recommendations.pdf.role') }}</p>
 					<p class="reco__context">{{ __('recommendations.pdf.context') }}</p>
 					<p>{{ __('recommendations.pdf.body') }}</p>
 					<a href="{{ asset('recommandations/Jérémy Escassut - Lettre de recommandation par Pierre Souillé.pdf') }}" target="_blank" rel="noopener noreferrer" class="pf-btn pf-btn--secondary pf-btn--small">
