@@ -37,6 +37,7 @@ Catégories : **Ajouté**, **Modifié**, **Corrigé**, **Supprimé**, **Sécurit
 ### Modifié
 - Contenu aligné sur le Master Profile (source de vérité du profil), en FR et en EN : titre « Product owner, chef de projet IT et business analyst » (balises, données structurées et images d'aperçu `og-fr.jpg` / `og-en.jpg` comprises), paragraphes « À propos » (postes recherchés, profil junior en développement, disponibilité, mobilité, langues, certifications Scrum en préparation), expériences ADM et e2f (compte Apple, 10 à 20 projets en parallèle, remplacement du chef de projet), études (dates et contenus) et projet Admiral.
 - Choix de CV : nouvelles versions Product Owner, Chef de projet IT et Business Analyst / AMOA, sans numéro de téléphone ni e-mail des référents ; la page `/cv` affiche la version Business Analyst / AMOA.
+- Projets Livret CDA et Breaking Cat : rôle reformulé (« Conception et développement avec GitHub Copilot ») au lieu de « full stack ».
 - Stack limitée aux technologies réellement pratiquées ou utilisées sur un projet livré (React, PHP, Symfony, PostgreSQL, Java, Spring Boot, Jira, Claude Code, Codex, Lovable).
 - CV remplacés par les nouvelles versions de novembre 2026 (expérience Primever, références) pour les trois profils, sous les mêmes noms de fichiers. Photo recompressée : environ 165 Ko par fichier au lieu de 1,7 Mo.
 - Titre de l'onglet de l'accueil : « Jérémy Escassut · » suivi du métier, au lieu de « Portfolio - Jérémy Escassut ».
