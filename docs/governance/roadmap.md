@@ -121,7 +121,8 @@ Contexte : le contenu du site doit reprendre uniquement les faits avérés de `B
 - [x] Aligner titre, accroche SEO, images d'apercu, A propos, Experience, Etudes et projet Admiral (FR/EN).
 - [x] Limiter la stack aux technologies pratiquees ou utilisees sur un projet livre.
 - [x] Mentions legales : retirer l'adresse postale, afficher l'adresse pro.
-- [ ] Purger l'historique Git des anciens CV contenant des donnees personnelles (`git filter-repo` + push force sur `main`) : en attente de validation explicite de Jeremy.
+- [x] Purger l'historique Git des anciens CV contenant des donnees personnelles (`git filter-repo` + push force des branches, 2026-12-08, valide par Jeremy) ; adresse postale retiree des anciennes versions des traductions.
+- [ ] Supprimer ou remplacer les tags `v0.2-mail`, `v0.3-projects-added` et `v1.0-stable`, qui pointent encore vers l'ancien historique (anciens CV).
 - [x] Reformuler le role affiche des projets Livret CDA et Breaking Cat (« full stack » -> developpement avec GitHub Copilot) ; pas d'ajout au Master Profile (decision de Jeremy, 2026-12-08).
 
 ## Phase 6 - Refonte UX quick wins (lot du 2026-11-27)

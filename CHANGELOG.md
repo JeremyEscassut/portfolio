@@ -9,6 +9,7 @@ Catégories : **Ajouté**, **Modifié**, **Corrigé**, **Supprimé**, **Sécurit
 
 ### Sécurité
 - Mentions légales : adresse postale retirée (article 6-III-2 de la LCEN pour un éditeur particulier) et adresse e-mail personnelle remplacée par l'adresse pro `jeremyescassut@gmail.com`.
+- Historique Git réécrit : anciens CV (téléphone, e-mails des référents, âge) et adresse postale retirés de toutes les branches. Les tags `v0.2-mail`, `v0.3-projects-added` et `v1.0-stable` pointent encore vers l'ancien historique.
 - Anciens CV retirés du site : ils contenaient le numéro de téléphone et les e-mails professionnels des référents.
 
 ### Supprimé
