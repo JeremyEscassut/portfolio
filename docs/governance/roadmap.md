@@ -120,6 +120,7 @@ Contexte : le contenu du site doit reprendre uniquement les faits avérés de `B
 - [x] Retirer le CV « Developpeur Full Stack oriente Produit & UX » (positionnement abandonne, contenu non conforme).
 - [x] Aligner titre, accroche SEO, images d'apercu, A propos, Experience, Etudes et projet Admiral (FR/EN).
 - [x] Limiter la stack aux technologies pratiquees ou utilisees sur un projet livre.
+- [x] Ajouter le profil Concepteur Developpeur d'Applications (titre, SEO, images d'apercu, 4e CV portfolio) : oubli corrige le 2026-12-08.
 - [x] Mentions legales : retirer l'adresse postale, afficher l'adresse pro.
 - [x] Purger l'historique Git des anciens CV contenant des donnees personnelles (`git filter-repo` + push force des branches, 2026-12-08, valide par Jeremy) ; adresse postale retiree des anciennes versions des traductions.
 - [ ] Supprimer ou remplacer les tags `v0.2-mail`, `v0.3-projects-added` et `v1.0-stable`, qui pointent encore vers l'ancien historique (anciens CV).

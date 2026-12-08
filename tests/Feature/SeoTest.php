@@ -34,7 +34,7 @@ class SeoTest extends TestCase
         $this->get(route('home', ['locale' => 'en']))
             ->assertSee('<meta property="og:image" content="' . asset('images/og-en.jpg') . '">', false)
             ->assertSee('<meta property="og:locale" content="en_US">', false)
-            ->assertSee('Product owner, IT project manager and business analyst', false)
+            ->assertSee('Product owner, IT project manager, business analyst and application designer', false)
             ->assertSee('"@type":"Person"', false);
 
         $this->get(route('home', ['locale' => 'fr']))

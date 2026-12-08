@@ -19,7 +19,7 @@
   "cv.download": "Download CV",
   "cv.intro": "You can view or download my CV in PDF format (in French).",
 
-  "home.job_title": "Product owner, IT project manager and business analyst",
+  "home.job_title": "Product owner, IT project manager, business analyst and application designer",
 
   "about.p1": "For 11 years at e2f Translations, mainly on the Apple account, I worked as a translator and managed 10 to 20 international projects in parallel every day. In 2026, I earned the French Application Designer-Developer qualification (RNCP level 6). I find the same rigour there, the same attention to detail and the satisfaction of turning a need into a concrete solution.",
   "about.p2": "My approach is both business and technical: I gather needs, turn them into specifications and features, and connect business and technical teams. In the applications I design, what is used often is available right away, and nothing is shown unless it is needed at that moment.",
@@ -181,9 +181,11 @@
   "cv.modal.po": "Product owner CV",
   "cv.modal.ba": "Business analyst CV",
   "cv.modal.ba_desc": "Functional analysis and specifications",
+  "cv.modal.cda": "Application designer-developer CV",
+  "cv.modal.cda_desc": "Business application changes and AI-assisted proofs of concept",
   "cv.modal.po_desc": "Needs gathering, prioritisation and acceptance testing",
   "footer.contact": "Contact me",
-  "home.meta_description": "Jérémy Escassut, product owner, IT project manager and business analyst. Projects, experience and recommendations.",
+  "home.meta_description": "Jérémy Escassut, product owner, IT project manager, business analyst and application designer-developer. Projects, experience and recommendations.",
   "nav.top": "Back to top",
   "nav.sections": "Page sections",
   "nav.sections_open": "Jump to a section",

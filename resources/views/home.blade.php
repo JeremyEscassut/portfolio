@@ -577,6 +577,7 @@ $cvs = [
 	['file' => 'ESCASSUT_JEREMY_-_CV_Product_Owner.pdf', 'title' => 'cv.modal.po', 'desc' => 'cv.modal.po_desc'],
 	['file' => 'ESCASSUT_JEREMY_-_CV_Chef_de_projet_IT.pdf', 'title' => 'cv.modal.pm', 'desc' => 'cv.modal.pm_desc'],
 	['file' => 'ESCASSUT_JEREMY_-_CV_Business_Analyst_AMOA.pdf', 'title' => 'cv.modal.ba', 'desc' => 'cv.modal.ba_desc'],
+	['file' => 'ESCASSUT_JEREMY_-_CV_Concepteur_Developpeur_d_Applications.pdf', 'title' => 'cv.modal.cda', 'desc' => 'cv.modal.cda_desc'],
 ];
 @endphp
 {{-- Native modal dialog, opened through the URL hash #cv-selector-modal (resources/js/app.js). --}}

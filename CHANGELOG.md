@@ -36,6 +36,7 @@ Catégories : **Ajouté**, **Modifié**, **Corrigé**, **Supprimé**, **Sécurit
 - Carrousel Admiral : chaque capture est annoncée aux lecteurs d'écran (« Capture 2 sur 3 ») quand on change de capture, aux flèches, aux points ou au doigt.
 
 ### Modifié
+- Profil Concepteur Développeur d'Applications ajouté aux postes recherchés : titre, description SEO et images d'aperçu mis à jour, et 4e CV « Concepteur Développeur d'Applications » (version portfolio, sans téléphone ni e-mail des référents) dans le choix de CV.
 - Contenu aligné sur le Master Profile (source de vérité du profil), en FR et en EN : titre « Product owner, chef de projet IT et business analyst » (balises, données structurées et images d'aperçu `og-fr.jpg` / `og-en.jpg` comprises), paragraphes « À propos » (postes recherchés, profil junior en développement, disponibilité, mobilité, langues, certifications Scrum en préparation), expériences ADM et e2f (compte Apple, 10 à 20 projets en parallèle, remplacement du chef de projet), études (dates et contenus) et projet Admiral.
 - Choix de CV : nouvelles versions Product Owner, Chef de projet IT et Business Analyst / AMOA, sans numéro de téléphone ni e-mail des référents ; la page `/cv` affiche la version Business Analyst / AMOA.
 - Projets Livret CDA et Breaking Cat : rôle reformulé (« Conception et développement avec GitHub Copilot ») au lieu de « full stack ».
