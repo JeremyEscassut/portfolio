@@ -122,7 +122,7 @@ Contexte : le contenu du site doit reprendre uniquement les faits avérés de `B
 - [x] Limiter la stack aux technologies pratiquees ou utilisees sur un projet livre.
 - [x] Mentions legales : retirer l'adresse postale, afficher l'adresse pro.
 - [ ] Purger l'historique Git des anciens CV contenant des donnees personnelles (`git filter-repo` + push force sur `main`) : en attente de validation explicite de Jeremy.
-- [ ] Trancher le role affiche des projets de formation Livret CDA et Breaking Cat (« full stack ») et les ajouter au Master Profile s'ils sont conserves.
+- [x] Reformuler le role affiche des projets Livret CDA et Breaking Cat (« full stack » -> developpement avec GitHub Copilot) ; pas d'ajout au Master Profile (decision de Jeremy, 2026-12-08).
 
 ## Phase 6 - Refonte UX quick wins (lot du 2026-11-27)
 
