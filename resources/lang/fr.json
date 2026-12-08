@@ -19,7 +19,7 @@
   "cv.download": "Télécharger le CV",
   "cv.intro": "Vous pouvez consulter ou télécharger mon CV au format PDF.",
 
-  "home.job_title": "Product owner, chef de projet IT et business analyst",
+  "home.job_title": "Product owner, chef de projet IT, business analyst et concepteur d'applications",
 
   "about.p1": "Pendant 11 ans chez e2f Translations, principalement sur le compte Apple, j'ai été traducteur et j'ai géré au quotidien 10 à 20 projets internationaux en parallèle. En 2026, j'ai obtenu le titre de Concepteur Développeur d'Applications (RNCP niveau 6). J'y retrouve la même rigueur, le goût du détail et la satisfaction de transformer un besoin en solution concrète.",
   "about.p2": "Mon approche est à la fois métier et technique : je recueille les besoins, je les traduis en spécifications et en fonctionnalités, et je fais le lien entre les équipes métier et techniques. Dans les applications que je conçois, ce qui sert souvent est accessible immédiatement, et rien ne s'affiche s'il ne sert pas au bon moment.",
@@ -181,9 +181,11 @@
   "cv.modal.po": "CV Product Owner",
   "cv.modal.ba": "CV Business Analyst / AMOA",
   "cv.modal.ba_desc": "Analyse fonctionnelle et spécifications",
+  "cv.modal.cda": "CV Concepteur Développeur d'Applications",
+  "cv.modal.cda_desc": "Évolutions d'applications métier et POC assistés par IA",
   "cv.modal.po_desc": "Recueil des besoins, priorisation et recette",
   "footer.contact": "Me contacter",
-  "home.meta_description": "Jérémy Escassut, product owner, chef de projet IT et business analyst / AMOA. Projets, parcours et recommandations.",
+  "home.meta_description": "Jérémy Escassut, product owner, chef de projet IT, business analyst / AMOA et concepteur développeur d'applications. Projets, parcours et recommandations.",
   "nav.top": "Haut de page",
   "nav.sections": "Sections de la page",
   "nav.sections_open": "Aller à une section",
