@@ -2,7 +2,7 @@
 
 ## Horizon
 
-- Derniere synchronisation : 2026-11-27 (etat reel du lot `feature/portfolio-ux-quickwins`).
+- Derniere synchronisation : 2026-12-08 (etat reel du lot `content/align-master-profile`).
 - Version cible : v3.0 Refonte UX, performance et bilinguisme (apres v1.1 Stabilisation qualite et gouvernance). Numero choisi par Jeremy le 2026-11-27 : les branches de sauvegarde `v1.1` a `v2.3` existent deja.
 - Depot de reference : GitHub (`origin`). GitLab abandonne le 2026-11-27.
 - Historique des changements livres et en cours : `CHANGELOG.md`.
@@ -16,6 +16,7 @@
 3. Google Analytics : mentions legales corrigees ; reste le consentement avant chargement (bandeau) ou une mesure sans cookie. [En cours]
 4. Garantir un affichage fiable sur navigateurs/appareils principaux : il reste Safari, Firefox, Edge et appareils reels. [En cours]
 5. Consolider la gouvernance et l'exploitation. [Continu]
+6. Aligner le contenu du portfolio sur le Master Profile (phase 5b) et purger l'historique Git des anciens CV. [En cours]
 
 ## Plan par phases
 
@@ -81,7 +82,7 @@ Criteres de sortie :
 - [ ] Basculer le contact sur l'adresse pro `jeremyescassut@gmail.com` :
     - [ ] configurer la boite / l'envoi sur Alwaysdata,
     - [ ] mettre a jour `MAIL_CONTACT_ADDRESS` (reception du formulaire) dans le `.env` de production ; `MAIL_PUBLIC_CONTACT_ADDRESS` (adresse affichee aux visiteurs) vaut deja cette adresse par defaut,
-    - [ ] mettre a jour l'adresse des mentions legales (`mentions.*` dans `resources/lang/fr.json` et `en.json`, actuellement `j.losaint@gmail.com`),
+    - [x] mettre a jour l'adresse des mentions legales (`mentions.*` dans `resources/lang/fr.json` et `en.json`) : fait le 2026-12-08 (branche `content/align-master-profile`), adresse postale retiree au passage,
     - [ ] tester un envoi reel du formulaire apres bascule.
 
 ## Phase 5 - Evolutions produit et UX
@@ -110,6 +111,18 @@ Criteres de sortie :
     - [x] version Product Owner / Transformation digitale.
 - [x] Remplacer le titre par `Product owner, chef de projet IT et developpeur UX/UI` et ajouter une phrase d'accroche (FR/EN).
 - [x] Remplacer le degrade du fond clair par un fond uni (le halo qui suit la souris est conserve).
+
+## Phase 5b - Alignement du contenu sur le Master Profile (lot du 2026-12-08, branche `content/align-master-profile`)
+
+Contexte : le contenu du site doit reprendre uniquement les faits avérés de `Base_de_Master_Profile.md` (Google Drive de Jeremy) et ne publier aucune donnee privee.
+
+- [x] Remplacer les 3 CV par les versions portfolio (Product Owner, Chef de projet IT, Business Analyst / AMOA) sans telephone ni e-mail des referents.
+- [x] Retirer le CV « Developpeur Full Stack oriente Produit & UX » (positionnement abandonne, contenu non conforme).
+- [x] Aligner titre, accroche SEO, images d'apercu, A propos, Experience, Etudes et projet Admiral (FR/EN).
+- [x] Limiter la stack aux technologies pratiquees ou utilisees sur un projet livre.
+- [x] Mentions legales : retirer l'adresse postale, afficher l'adresse pro.
+- [ ] Purger l'historique Git des anciens CV contenant des donnees personnelles (`git filter-repo` + push force sur `main`) : en attente de validation explicite de Jeremy.
+- [ ] Trancher le role affiche des projets de formation Livret CDA et Breaking Cat (« full stack ») et les ajouter au Master Profile s'ils sont conserves.
 
 ## Phase 6 - Refonte UX quick wins (lot du 2026-11-27)
 
