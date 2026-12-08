@@ -7,6 +7,13 @@ Catégories : **Ajouté**, **Modifié**, **Corrigé**, **Supprimé**, **Sécurit
 
 ## [Non publié]
 
+### Sécurité
+- Mentions légales : adresse postale retirée (article 6-III-2 de la LCEN pour un éditeur particulier) et adresse e-mail personnelle remplacée par l'adresse pro `jeremyescassut@gmail.com`.
+- Anciens CV retirés du site : ils contenaient le numéro de téléphone et les e-mails professionnels des référents.
+
+### Supprimé
+- CV « Développeur Full Stack orienté Produit & UX », « Chef de projet – Coordination internationale » et « Product Owner – Transformation digitale ».
+
 ### Ajouté
 - Lien « Voir le code et les règles de ce portfolio » sous le paragraphe sur l'IA, vers le dépôt public GitHub.
 - Aperçu des liens partagés (LinkedIn, messageries) : balises Open Graph et Twitter, avec une image d'aperçu en français et en anglais (`public/images/og-fr.jpg`, `og-en.jpg`).
@@ -28,6 +35,9 @@ Catégories : **Ajouté**, **Modifié**, **Corrigé**, **Supprimé**, **Sécurit
 - Carrousel Admiral : chaque capture est annoncée aux lecteurs d'écran (« Capture 2 sur 3 ») quand on change de capture, aux flèches, aux points ou au doigt.
 
 ### Modifié
+- Contenu aligné sur le Master Profile (source de vérité du profil), en FR et en EN : titre « Product owner, chef de projet IT et business analyst » (balises, données structurées et images d'aperçu `og-fr.jpg` / `og-en.jpg` comprises), paragraphes « À propos » (postes recherchés, profil junior en développement, disponibilité, mobilité, langues, certifications Scrum en préparation), expériences ADM et e2f (compte Apple, 10 à 20 projets en parallèle, remplacement du chef de projet), études (dates et contenus) et projet Admiral.
+- Choix de CV : nouvelles versions Product Owner, Chef de projet IT et Business Analyst / AMOA, sans numéro de téléphone ni e-mail des référents ; la page `/cv` affiche la version Business Analyst / AMOA.
+- Stack limitée aux technologies réellement pratiquées ou utilisées sur un projet livré (React, PHP, Symfony, PostgreSQL, Java, Spring Boot, Jira, Claude Code, Codex, Lovable).
 - CV remplacés par les nouvelles versions de novembre 2026 (expérience Primever, références) pour les trois profils, sous les mêmes noms de fichiers. Photo recompressée : environ 165 Ko par fichier au lieu de 1,7 Mo.
 - Titre de l'onglet de l'accueil : « Jérémy Escassut · » suivi du métier, au lieu de « Portfolio - Jérémy Escassut ».
 - Les adresses inconnues renvoient une vraie page 404 au lieu de l'accueil (qui répondait avec un code 200). Les routes « attrape-tout » et le bloc de redirection devenu inaccessible sont supprimés de `routes/web.php`.
