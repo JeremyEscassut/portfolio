@@ -389,9 +389,11 @@ $icon = function (string $name): string {
 
 			@php
 			$stack = [
-				'front' => ['angular' => 'Angular', 'react' => 'React', 'html5' => 'HTML5', 'ionic' => 'Ionic'],
-				'back' => ['laravel' => 'Laravel', 'nodejs' => 'Node.js', 'python' => 'Python', 'django' => 'Django', 'java' => 'Java', 'spring-boot' => 'Spring Boot', 'symfony' => 'Symfony', 'postgresql' => 'PostgreSQL', 'mysql' => 'MySQL'],
-				'other' => ['jira' => 'Jira', 'postman' => 'Postman', 'php' => 'PHP'],
+				// Limited to the technologies actually practised or used on a delivered project
+				// (source of truth: the owner's Master Profile, "Compétences avérées").
+				'front' => ['react' => 'React'],
+				'back' => ['php' => 'PHP', 'symfony' => 'Symfony', 'postgresql' => 'PostgreSQL', 'java' => 'Java', 'spring-boot' => 'Spring Boot'],
+				'other' => ['jira' => 'Jira'],
 				'ai' => ['claude-code' => 'Claude Code', 'codex' => 'Codex', 'lovable' => 'Lovable'],
 			];
 			@endphp
@@ -572,9 +574,9 @@ $contactAddress = config('mail.public_contact_address');
 
 @php
 $cvs = [
-	['file' => 'ESCASSUT_JEREMY_-_CV_Développeur_Full_Stack_orienté_Produit_&_UX.pdf', 'title' => 'cv.modal.dev', 'desc' => 'cv.modal.dev_desc'],
-	['file' => 'ESCASSUT_JEREMY_-_CV_Chef_de_projet_Coordination_internationale.pdf', 'title' => 'cv.modal.pm', 'desc' => 'cv.modal.pm_desc'],
-	['file' => 'ESCASSUT_JEREMY_-_CV_Product_Owner_-_Transformation_digitale.pdf', 'title' => 'cv.modal.po', 'desc' => 'cv.modal.po_desc'],
+	['file' => 'ESCASSUT_JEREMY_-_CV_Product_Owner.pdf', 'title' => 'cv.modal.po', 'desc' => 'cv.modal.po_desc'],
+	['file' => 'ESCASSUT_JEREMY_-_CV_Chef_de_projet_IT.pdf', 'title' => 'cv.modal.pm', 'desc' => 'cv.modal.pm_desc'],
+	['file' => 'ESCASSUT_JEREMY_-_CV_Business_Analyst_AMOA.pdf', 'title' => 'cv.modal.ba', 'desc' => 'cv.modal.ba_desc'],
 ];
 @endphp
 {{-- Native modal dialog, opened through the URL hash #cv-selector-modal (resources/js/app.js). --}}
